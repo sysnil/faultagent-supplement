@@ -1,0 +1,44 @@
+[
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "76.00",
+  "fault": "NONE",
+  "canceled_order_status": "4",
+  "refund_property_holds": true
+ },
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "76.00",
+  "fault": "NONE",
+  "canceled_order_status": "4",
+  "refund_property_holds": true
+ },
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "76.00",
+  "fault": "NONE",
+  "canceled_order_status": "4",
+  "refund_property_holds": true
+ },
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "0",
+  "fault": "POD_FAILURE",
+  "canceled_order_status": "4",
+  "refund_property_holds": false
+ },
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "0",
+  "fault": "POD_FAILURE",
+  "canceled_order_status": "4",
+  "refund_property_holds": false
+ },
+ {
+  "expected_refund": "76.00",
+  "observed_refund": "0",
+  "fault": "POD_FAILURE",
+  "canceled_order_status": "4",
+  "refund_property_holds": false
+ }
+]

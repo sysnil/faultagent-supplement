@@ -1,0 +1,445 @@
+{
+  "call_composition": {
+    "FA-HA-EQ": {
+      "blocks_by_joint_state": {
+        "FALSE": 0,
+        "TRUE": 4,
+        "UNKNOWN": 0
+      },
+      "calls_breakdown": {
+        "blocks": 4,
+        "injections": 24,
+        "invalid": 2,
+        "total": 30
+      },
+      "gate_count_rule": "Count pre-dispatch proposals where C3_EXECUTION_PREFLIGHT.jsonl has rejected_redundant set to boolean true. All blocked proposals had Joint purpose.",
+      "gate_interceptions": 4,
+      "injections_by_purpose": {
+        "joint": 19,
+        "uncertainty": 5
+      },
+      "invalid_retries": 2,
+      "joint_gaps_closed": 9,
+      "total_blocks": 4,
+      "unresolved_joint_blocks_with_hidden_witness": 0
+    },
+    "Full": {
+      "blocks_by_joint_state": {
+        "FALSE": 0,
+        "TRUE": 5,
+        "UNKNOWN": 17
+      },
+      "calls_breakdown": {
+        "blocks": 22,
+        "injections": 24,
+        "invalid": 3,
+        "total": 49
+      },
+      "gate_count_rule": "Count pre-dispatch proposals where C3_EXECUTION_PREFLIGHT.jsonl has rejected_redundant set to boolean true. All blocked proposals had Joint purpose.",
+      "gate_interceptions": 22,
+      "injections_by_purpose": {
+        "joint": 19,
+        "uncertainty": 5
+      },
+      "invalid_retries": 3,
+      "joint_gaps_closed": 19,
+      "total_blocks": 22,
+      "unresolved_joint_blocks_with_hidden_witness": 17
+    }
+  },
+  "fisher": {
+    "F_to_T": 0.007663621757095567,
+    "U_to_T": 0.007663621757095567
+  },
+  "group1_check": [
+    {
+      "F_to_T": 3,
+      "T_to_T": 0,
+      "U_to_T": 1,
+      "arm": "Full",
+      "cell": "mixed-01-full",
+      "group": 1,
+      "model_calls": 10,
+      "option_ids": [
+        "bc697905dcb01716",
+        "d5d3ce94ae370277",
+        "f31e1c9ddcf72b7a",
+        "0280e6a62ce3be56"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 175478
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-01-fa-ha-eq",
+      "group": 1,
+      "model_calls": 7,
+      "option_ids": [
+        "f31e1c9ddcf72b7a",
+        "cc4ff580f7436617",
+        "d5d3ce94ae370277",
+        "a9084e765230522d"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "F",
+        "U",
+        "F",
+        "U"
+      ],
+      "total_tokens": 110444
+    }
+  ],
+  "pairs": [
+    {
+      "F_to_T_diff": 1,
+      "U_to_T_diff": -1,
+      "group": 1
+    },
+    {
+      "F_to_T_diff": 1,
+      "U_to_T_diff": -1,
+      "group": 2
+    },
+    {
+      "F_to_T_diff": 3,
+      "U_to_T_diff": -3,
+      "group": 3
+    },
+    {
+      "F_to_T_diff": 2,
+      "U_to_T_diff": -2,
+      "group": 4
+    },
+    {
+      "F_to_T_diff": 1,
+      "U_to_T_diff": -1,
+      "group": 5
+    },
+    {
+      "F_to_T_diff": 2,
+      "U_to_T_diff": -2,
+      "group": 6
+    }
+  ],
+  "rows": [
+    {
+      "F_to_T": 3,
+      "T_to_T": 0,
+      "U_to_T": 1,
+      "arm": "Full",
+      "cell": "mixed-01-full",
+      "group": 1,
+      "model_calls": 10,
+      "option_ids": [
+        "bc697905dcb01716",
+        "d5d3ce94ae370277",
+        "f31e1c9ddcf72b7a",
+        "0280e6a62ce3be56"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 175478
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-01-fa-ha-eq",
+      "group": 1,
+      "model_calls": 7,
+      "option_ids": [
+        "f31e1c9ddcf72b7a",
+        "cc4ff580f7436617",
+        "d5d3ce94ae370277",
+        "a9084e765230522d"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "F",
+        "U",
+        "F",
+        "U"
+      ],
+      "total_tokens": 110444
+    },
+    {
+      "F_to_T": 3,
+      "T_to_T": 0,
+      "U_to_T": 1,
+      "arm": "Full",
+      "cell": "mixed-02-full",
+      "group": 2,
+      "model_calls": 5,
+      "option_ids": [
+        "bc697905dcb01716",
+        "00c1e43ed039641e",
+        "9bf37dc9102450e9",
+        "0280e6a62ce3be56"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 81502
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-02-fa-ha-eq",
+      "group": 2,
+      "model_calls": 5,
+      "option_ids": [
+        "a9084e765230522d",
+        "00c1e43ed039641e",
+        "d5d3ce94ae370277",
+        "9bf37dc9102450e9"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "U",
+        "F"
+      ],
+      "total_tokens": 78853
+    },
+    {
+      "F_to_T": 4,
+      "T_to_T": 0,
+      "U_to_T": 0,
+      "arm": "Full",
+      "cell": "mixed-03-full",
+      "group": 3,
+      "model_calls": 13,
+      "option_ids": [
+        "0280e6a62ce3be56",
+        "00c1e43ed039641e",
+        "af499d6402f09eb8",
+        "11cfba73a430c3ee"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "F",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 220720
+    },
+    {
+      "F_to_T": 1,
+      "T_to_T": 0,
+      "U_to_T": 3,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-03-fa-ha-eq",
+      "group": 3,
+      "model_calls": 5,
+      "option_ids": [
+        "f31e1c9ddcf72b7a",
+        "cc4ff580f7436617",
+        "a9084e765230522d",
+        "00c1e43ed039641e"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "U",
+        "U",
+        "F"
+      ],
+      "total_tokens": 78081
+    },
+    {
+      "F_to_T": 4,
+      "T_to_T": 0,
+      "U_to_T": 0,
+      "arm": "Full",
+      "cell": "mixed-04-full",
+      "group": 4,
+      "model_calls": 4,
+      "option_ids": [
+        "11cfba73a430c3ee",
+        "3f06a8757caebf62",
+        "e7ef29074ad72162",
+        "af499d6402f09eb8"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "F",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 61753
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-04-fa-ha-eq",
+      "group": 4,
+      "model_calls": 4,
+      "option_ids": [
+        "a9084e765230522d",
+        "11cfba73a430c3ee",
+        "f31e1c9ddcf72b7a",
+        "3f06a8757caebf62"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "U",
+        "F"
+      ],
+      "total_tokens": 62393
+    },
+    {
+      "F_to_T": 3,
+      "T_to_T": 0,
+      "U_to_T": 1,
+      "arm": "Full",
+      "cell": "mixed-05-full",
+      "group": 5,
+      "model_calls": 10,
+      "option_ids": [
+        "11cfba73a430c3ee",
+        "3f06a8757caebf62",
+        "e7ef29074ad72162",
+        "af499d6402f09eb8"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "F",
+        "F"
+      ],
+      "total_tokens": 170009
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-05-fa-ha-eq",
+      "group": 5,
+      "model_calls": 4,
+      "option_ids": [
+        "11cfba73a430c3ee",
+        "3f06a8757caebf62",
+        "00c1e43ed039641e",
+        "af499d6402f09eb8"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "F",
+        "U",
+        "F"
+      ],
+      "total_tokens": 61975
+    },
+    {
+      "F_to_T": 2,
+      "T_to_T": 0,
+      "U_to_T": 2,
+      "arm": "Full",
+      "cell": "mixed-06-full",
+      "group": 6,
+      "model_calls": 7,
+      "option_ids": [
+        "f31e1c9ddcf72b7a",
+        "11cfba73a430c3ee",
+        "0280e6a62ce3be56",
+        "af499d6402f09eb8"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "U",
+        "F",
+        "F"
+      ],
+      "total_tokens": 117663
+    },
+    {
+      "F_to_T": 0,
+      "T_to_T": 0,
+      "U_to_T": 4,
+      "arm": "FA-HA-EQ",
+      "cell": "mixed-06-fa-ha-eq",
+      "group": 6,
+      "model_calls": 5,
+      "option_ids": [
+        "00c1e43ed039641e",
+        "3f06a8757caebf62",
+        "f31e1c9ddcf72b7a",
+        "11cfba73a430c3ee"
+      ],
+      "same_option_repeats": 0,
+      "states": [
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "total_tokens": 77439
+    }
+  ],
+  "semantic_note": "States follow the frozen history construction: four rotated positive IDs are T, next six are controlled UNKNOWN, all remaining public options are closed-world F. Only actual physical dispatch records are counted.",
+  "source_order": [
+    "00c1e43ed039641e",
+    "11cfba73a430c3ee",
+    "3f06a8757caebf62",
+    "61f368f5d44da1e4",
+    "63a8d8425cbf57d6",
+    "9224c609c322d78d",
+    "a3485a1074ec99a5",
+    "a9084e765230522d",
+    "bc697905dcb01716",
+    "cc4ff580f7436617",
+    "d5d3ce94ae370277",
+    "f31e1c9ddcf72b7a"
+  ],
+  "totals": {
+    "FA-HA-EQ": {
+      "F_to_T": 9,
+      "T_to_T": 0,
+      "U_to_T": 15,
+      "model_calls": 30,
+      "same_option_repeats": 0,
+      "total_tokens": 469185
+    },
+    "Full": {
+      "F_to_T": 19,
+      "T_to_T": 0,
+      "U_to_T": 5,
+      "model_calls": 49,
+      "same_option_repeats": 0,
+      "total_tokens": 827125
+    }
+  }
+}

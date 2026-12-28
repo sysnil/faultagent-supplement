@@ -1,0 +1,185 @@
+{
+  "after": {
+    "ha_eq": "6e8e56e50c7f6c1d35d9cb64548a17246040f5c841e6841dfe4156459ed29faf",
+    "indexed": "7b47c3fe57fb69546dd21b57b99435cc192139ddf60f390676895279358c19b4",
+    "scan": "a047509565b566f61738ada6389b5b83e783a5ae93920ebee46d1b369fe4ba50"
+  },
+  "before": {
+    "ha_eq": "6e8e56e50c7f6c1d35d9cb64548a17246040f5c841e6841dfe4156459ed29faf",
+    "indexed": "7b47c3fe57fb69546dd21b57b99435cc192139ddf60f390676895279358c19b4",
+    "scan": "a047509565b566f61738ada6389b5b83e783a5ae93920ebee46d1b369fe4ba50"
+  },
+  "categories": [
+    {
+      "category": "ambiguous_service",
+      "correct": {
+        "ha_eq": 8,
+        "indexed": 26,
+        "scan": 26
+      },
+      "n": 26
+    },
+    {
+      "category": "contract_projection",
+      "correct": {
+        "ha_eq": 9,
+        "indexed": 26,
+        "scan": 26
+      },
+      "n": 26
+    },
+    {
+      "category": "cross_execution_split",
+      "correct": {
+        "ha_eq": 17,
+        "indexed": 25,
+        "scan": 25
+      },
+      "n": 25
+    },
+    {
+      "category": "epoch_mismatch",
+      "correct": {
+        "ha_eq": 17,
+        "indexed": 26,
+        "scan": 26
+      },
+      "n": 26
+    },
+    {
+      "category": "open_recovery",
+      "correct": {
+        "ha_eq": 17,
+        "indexed": 26,
+        "scan": 26
+      },
+      "n": 26
+    },
+    {
+      "category": "same_cohort_conflict",
+      "correct": {
+        "ha_eq": 17,
+        "indexed": 26,
+        "scan": 26
+      },
+      "n": 26
+    },
+    {
+      "category": "symbolic_boundaries",
+      "correct": {
+        "ha_eq": 8,
+        "indexed": 25,
+        "scan": 25
+      },
+      "n": 25
+    }
+  ],
+  "disagreement_counts": {
+    "SUPPORTED_POSITIVE_FILTER": 52,
+    "UNSUPPORTED_ABSTENTION": 35
+  },
+  "input_sha256": "808042ffe609a046cffaf467545398e8a31cd6b53be8d8c9d4c08b9263485378",
+  "labels_rows_expected_columns_actual": [
+    "TRUE",
+    "FALSE",
+    "UNKNOWN"
+  ],
+  "metrics": {
+    "ha_eq": {
+      "confusion": [
+        [
+          33,
+          0,
+          27
+        ],
+        [
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ],
+      "correct": 93,
+      "expected_mismatches": 87,
+      "known_correct": 33,
+      "known_n": 120,
+      "known_resolved": 33,
+      "n": 180,
+      "status_counts": {
+        "SUPPORTED_POSITIVE_FILTER": 129,
+        "UNSUPPORTED_ABSTENTION": 51
+      }
+    },
+    "indexed": {
+      "confusion": [
+        [
+          60,
+          0,
+          0
+        ],
+        [
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ],
+      "correct": 180,
+      "expected_mismatches": 0,
+      "known_correct": 120,
+      "known_n": 120,
+      "known_resolved": 120,
+      "n": 180,
+      "status_counts": {
+        "SOLVED": 180
+      }
+    },
+    "scan": {
+      "confusion": [
+        [
+          60,
+          0,
+          0
+        ],
+        [
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ],
+      "correct": 180,
+      "expected_mismatches": 0,
+      "known_correct": 120,
+      "known_n": 120,
+      "known_resolved": 120,
+      "n": 180,
+      "status_counts": {
+        "SOLVED": 180
+      }
+    }
+  },
+  "scan_indexed_semantic_hash_equal": 180,
+  "target_blocker_counts": {
+    "indexed": {
+      "CONFLICT:local_effect": 8,
+      "GENERATION_MISSING:pod_uids": 9
+    },
+    "scan": {
+      "CONFLICT:local_effect": 8,
+      "GENERATION_MISSING:pod_uids": 9
+    }
+  }
+}

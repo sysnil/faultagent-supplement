@@ -1,0 +1,121 @@
+phase,query,strict_equal,metadata_only_equal,unordered_semantic_equal,first_strict_diff
+base,0,False,True,True,see JSON evidence if false
+base,1,False,True,True,see JSON evidence if false
+base,2,False,True,True,see JSON evidence if false
+base,3,False,True,True,see JSON evidence if false
+base,4,False,True,True,see JSON evidence if false
+base,5,False,True,True,see JSON evidence if false
+base,6,False,True,True,see JSON evidence if false
+base,7,False,True,True,see JSON evidence if false
+base,8,False,True,True,see JSON evidence if false
+base,9,False,True,True,see JSON evidence if false
+base,10,False,True,True,see JSON evidence if false
+base,11,False,True,True,see JSON evidence if false
+base,12,False,True,True,see JSON evidence if false
+base,13,False,True,True,see JSON evidence if false
+base,14,False,True,True,see JSON evidence if false
+base,15,False,True,True,see JSON evidence if false
+base,16,False,True,True,see JSON evidence if false
+base,17,False,True,True,see JSON evidence if false
+base,18,False,True,True,see JSON evidence if false
+base,19,False,True,True,see JSON evidence if false
+base,20,False,True,True,see JSON evidence if false
+base,21,False,True,True,see JSON evidence if false
+base,22,False,True,True,see JSON evidence if false
+base,23,False,True,True,see JSON evidence if false
+base,24,False,True,True,see JSON evidence if false
+base,25,False,True,True,see JSON evidence if false
+base,26,False,True,True,see JSON evidence if false
+base,27,False,True,True,see JSON evidence if false
+base,28,False,True,True,see JSON evidence if false
+base,29,False,True,True,see JSON evidence if false
+base,30,False,True,True,see JSON evidence if false
+base,31,False,True,True,see JSON evidence if false
+base,32,False,True,True,see JSON evidence if false
+base,33,False,True,True,see JSON evidence if false
+base,34,False,True,True,see JSON evidence if false
+base,35,False,True,True,see JSON evidence if false
+base,36,False,True,True,see JSON evidence if false
+base,37,False,True,True,see JSON evidence if false
+base,38,False,True,True,see JSON evidence if false
+base,39,False,True,True,see JSON evidence if false
+append_10,0,False,True,True,
+append_10,1,False,True,True,
+append_10,2,False,True,True,
+append_10,3,False,True,True,
+append_10,4,False,True,True,
+append_10,5,False,True,True,
+append_10,6,False,True,True,
+append_10,7,False,True,True,
+append_10,8,False,True,True,
+append_10,9,False,True,True,
+append_10,10,False,True,True,
+append_10,11,False,True,True,
+append_10,12,False,True,True,
+append_10,13,False,True,True,
+append_10,14,False,True,True,
+append_10,15,False,True,True,
+append_10,16,False,True,True,
+append_10,17,False,True,True,
+append_10,18,False,True,True,
+append_10,19,False,True,True,
+append_10,20,False,True,True,
+append_10,21,False,True,True,
+append_10,22,False,True,True,
+append_10,23,False,True,True,
+append_10,24,False,True,True,
+append_10,25,False,True,True,
+append_10,26,False,True,True,
+append_10,27,False,True,True,
+append_10,28,False,True,True,
+append_10,29,False,True,True,
+append_10,30,False,True,True,
+append_10,31,False,True,True,
+append_10,32,False,True,True,
+append_10,33,False,True,True,
+append_10,34,False,True,True,
+append_10,35,False,True,True,
+append_10,36,False,True,True,
+append_10,37,False,True,True,
+append_10,38,False,True,True,
+append_10,39,False,True,True,
+append_100,0,False,True,True,
+append_100,1,False,True,True,
+append_100,2,False,True,True,
+append_100,3,False,True,True,
+append_100,4,False,True,True,
+append_100,5,False,True,True,
+append_100,6,False,True,True,
+append_100,7,False,True,True,
+append_100,8,False,True,True,
+append_100,9,False,True,True,
+append_100,10,False,True,True,
+append_100,11,False,True,True,
+append_100,12,False,True,True,
+append_100,13,False,True,True,
+append_100,14,False,True,True,
+append_100,15,False,True,True,
+append_100,16,False,True,True,
+append_100,17,False,True,True,
+append_100,18,False,True,True,
+append_100,19,False,True,True,
+append_100,20,False,True,True,
+append_100,21,False,True,True,
+append_100,22,False,True,True,
+append_100,23,False,True,True,
+append_100,24,False,True,True,
+append_100,25,False,True,True,
+append_100,26,False,True,True,
+append_100,27,False,True,True,
+append_100,28,False,True,True,
+append_100,29,False,True,True,
+append_100,30,False,True,True,
+append_100,31,False,True,True,
+append_100,32,False,True,True,
+append_100,33,False,True,True,
+append_100,34,False,True,True,
+append_100,35,False,True,True,
+append_100,36,False,True,True,
+append_100,37,False,True,True,
+append_100,38,False,True,True,
+append_100,39,False,True,True,

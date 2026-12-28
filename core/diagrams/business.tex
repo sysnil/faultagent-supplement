@@ -1,0 +1,51 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (396,166);
+
+\node[font=\hd,anchor=west]at(2,7){(a) \ \ Failed cancellation};
+\node[hint,anchor=east]at(233,7){11-step pilot program};
+\draw[wire] (239,2)--(239,164);
+\node[font=\hd,anchor=west]at(246,7){(b) \ \ Matched fixed replays};
+\node[hint,anchor=west]at(246,19){Three fresh orders \enspace All six replies: HTTP 200};
+\draw[panel=ocean](2,15)rectangle(233,28);
+\node[font=\sm]at(117,21.5){Reserve $\to$ pay \quad \texttt{order\_id} bound \quad SQL state $=1$ (paid)};
+\foreach \x/\s in {23/Client,85/Cancel Svc,152/Order Svc,212/{\faDatabase\ Order DB}}{
+\node[tile=slate,minimum width=42pt,font=\sm\bfseries]at(\x,40){\s};
+\draw[dsh,wire](\x,46)--(\x,145);}
+\filldraw[draw=ocean,fill=ocean!8](20,53)rectangle(26,111);
+\filldraw[draw=ocean,fill=ocean!8](82,55)rectangle(88,100);
+\draw[panel=clay,dsh](142,49)rectangle(162,103);
+\draw[flow=ink](26,55)--(82,55);
+\node[hint,fill=white]at(54,50){GET cancel};
+\node[hint,text=clay,anchor=west]at(167,58){\faBolt\ PodFailure};
+\draw[flow=clay](88,68)--(146,68);
+\node[hint]at(115,62){GET order};
+\node[font=\hd,text=clay]at(152,68){\faTimes};
+\node[hint,align=left,anchor=west,fill=white,inner sep=1pt]at(29,70){\textsf{Cancel Svc:}\\\texttt{cancelTicket}\\$\to$\,\texttt{cancelOrder}};
+\draw[flow=clay,dsh](146,79)--(88,79);
+\node[hint,text=clay]at(116,74){exception};
+\node[tag=amber,font=\mi]at(89,88){\texttt{catch (Exception)} \ \ L40--51};
+\draw[flow=clay,dsh](82,99)--(26,99);
+\node[font=\mi,fill=white,text=clay,anchor=west]at(31,106){HTTP 200 \enspace \texttt{status=1, msg=error}};
+\node[tile=slate,font=\mi,anchor=west]at(2,117){UI: \texttt{status==1} closes panel and displays message \ (L287--304)};
+\node[tag=ocean,font=\mi]at(24,135){Evaluator};
+\draw[flow=ocean](46,135)--(212,135);
+\node[hint,fill=white,inner sep=1.4pt]at(129,130){Post-revocation SQL read};
+\draw[flow=clay,dsh](212,145)--(46,145);
+\node[font=\sm\bfseries,text=clay]at(114,157){\faExclamationTriangle\ \ Paid (1) $\ne$ canceled (4)};
+\foreach \y/\arm/\c/\flag/\msg/\db/\status/\retry in {
+46/Healthy/sea/1/{Success.}/4/{\faCheck\ Pass}/{0, \ldots Not Permitted},
+90/Fault 1/clay/1/error/1/{\faTimes\ Fail}/{1, error},
+134/Fault 2/clay/1/error/1/{\faTimes\ Fail}/{1, error}}{
+\draw[panel=\c](246,\y-19)rectangle(394,\y+19);
+\draw[\c,line width=1.9pt](247,\y-15)--(247,\y+15);
+\node[anchor=west,font=\sm\bfseries]at(253,\y-11){\arm};
+\node[anchor=east,font=\sm\bfseries,text=\c]at(387,\y-11){\status};
+\node[anchor=west,font=\sm]at(253,\y){First \quad\texttt{\flag, \msg}};
+\node[anchor=west,font=\sm]at(253,\y+11){Retry \ \texttt{\retry}};
+\foreach \dy in {0,11}{\node[anchor=east,font=\sm\bfseries,text=\c]at(387,\y+\dy){$\to$ SQL \db};}}
+\node[hint]at(320,161){Flag, message $\to$ state before cleanup};
+\end{tikzpicture}
+\end{document}

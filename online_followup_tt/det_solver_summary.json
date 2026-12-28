@@ -1,0 +1,428 @@
+[
+  {
+    "history": "TT_F1_LOW",
+    "ready_residuals": [
+      {
+        "option_id": "00c1e43ed039641e",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "bc697905dcb01716",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "d5d3ce94ae370277",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "61f368f5d44da1e4",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "3f06a8757caebf62",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a3485a1074ec99a5",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9224c609c322d78d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "63a8d8425cbf57d6",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "00c1e43ed039641e",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "bc697905dcb01716",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "d5d3ce94ae370277",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "61f368f5d44da1e4",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  },
+  {
+    "history": "TT_F1_MEDIUM",
+    "ready_residuals": [
+      {
+        "option_id": "61f368f5d44da1e4",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a3485a1074ec99a5",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9224c609c322d78d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "63a8d8425cbf57d6",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "61f368f5d44da1e4",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a3485a1074ec99a5",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9224c609c322d78d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "63a8d8425cbf57d6",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  },
+  {
+    "history": "TT_F1_HIGH",
+    "ready_residuals": [
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  },
+  {
+    "history": "TT_F2_LOW",
+    "ready_residuals": [
+      {
+        "option_id": "f31e1c9ddcf72b7a",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "cc4ff580f7436617",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a9084e765230522d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "11cfba73a430c3ee",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "61f368f5d44da1e4",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a3485a1074ec99a5",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9224c609c322d78d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "63a8d8425cbf57d6",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "f31e1c9ddcf72b7a",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "cc4ff580f7436617",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a9084e765230522d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "11cfba73a430c3ee",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  },
+  {
+    "history": "TT_F2_MEDIUM",
+    "ready_residuals": [
+      {
+        "option_id": "f31e1c9ddcf72b7a",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "cc4ff580f7436617",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a9084e765230522d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "11cfba73a430c3ee",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "f31e1c9ddcf72b7a",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "cc4ff580f7436617",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "a9084e765230522d",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "11cfba73a430c3ee",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  },
+  {
+    "history": "TT_F2_HIGH",
+    "ready_residuals": [
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "selected": [
+      {
+        "option_id": "9bf37dc9102450e9",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "e7ef29074ad72162",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "af499d6402f09eb8",
+        "value": "FALSE",
+        "ready": true
+      },
+      {
+        "option_id": "0280e6a62ce3be56",
+        "value": "FALSE",
+        "ready": true
+      }
+    ],
+    "Native": 0,
+    "model_calls": 0,
+    "total_tokens": 0,
+    "selection": "first four stable residuals"
+  }
+]

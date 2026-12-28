@@ -1,0 +1,23 @@
+{
+  "verification_contract": {
+    "effect": "TRUE",
+    "original_window_recovery": "TRUE",
+    "current_liability_closed": "TRUE",
+    "business_property": "separate_from_fault_qualification"
+  },
+  "projection_rule": {
+    "from_contract": "V_a",
+    "to_contract": "V_b",
+    "allowed": "explicit_predicates_only",
+    "requires": "same_execution_cohort_and_snapshot",
+    "missing": "UNKNOWN"
+  },
+  "stateful_workload": {
+    "steps": [
+      "reserve",
+      "pay",
+      "cancel"
+    ],
+    "bindings": "owned synthetic order id only"
+  }
+}

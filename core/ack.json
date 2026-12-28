@@ -1,0 +1,59 @@
+[
+ {
+  "arm": "Healthy",
+  "observations": [
+   {
+    "status": 1,
+    "msg": "Success.",
+    "sql": [
+     "4"
+    ]
+   },
+   {
+    "status": 0,
+    "msg": "Order Status Cancel Not Permitted",
+    "sql": [
+     "4"
+    ]
+   }
+  ]
+ },
+ {
+  "arm": "Fault 1",
+  "observations": [
+   {
+    "status": 1,
+    "msg": "error",
+    "sql": [
+     "1"
+    ]
+   },
+   {
+    "status": 1,
+    "msg": "error",
+    "sql": [
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "arm": "Fault 2",
+  "observations": [
+   {
+    "status": 1,
+    "msg": "error",
+    "sql": [
+     "1"
+    ]
+   },
+   {
+    "status": 1,
+    "msg": "error",
+    "sql": [
+     "1"
+    ]
+   }
+  ]
+ }
+]

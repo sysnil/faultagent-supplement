@@ -1,0 +1,74 @@
+[
+ {
+  "family": "1",
+  "level": "MEDIUM",
+  "run": "run26",
+  "method": "full"
+ },
+ {
+  "family": "1",
+  "level": "MEDIUM",
+  "run": "run27",
+  "method": "ablation"
+ },
+ {
+  "family": "1",
+  "level": "LOW",
+  "run": "run28",
+  "method": "ablation"
+ },
+ {
+  "family": "1",
+  "level": "LOW",
+  "run": "run29",
+  "method": "full"
+ },
+ {
+  "family": "1",
+  "level": "HIGH",
+  "run": "run30",
+  "method": "full"
+ },
+ {
+  "family": "1",
+  "level": "HIGH",
+  "run": "run31",
+  "method": "ablation"
+ },
+ {
+  "family": "2",
+  "level": "MEDIUM",
+  "run": "run32",
+  "method": "ablation"
+ },
+ {
+  "family": "2",
+  "level": "MEDIUM",
+  "run": "run33",
+  "method": "full"
+ },
+ {
+  "family": "2",
+  "level": "LOW",
+  "run": "run34",
+  "method": "full"
+ },
+ {
+  "family": "2",
+  "level": "LOW",
+  "run": "run35",
+  "method": "ablation"
+ },
+ {
+  "family": "2",
+  "level": "HIGH",
+  "run": "run36",
+  "method": "ablation"
+ },
+ {
+  "family": "2",
+  "level": "HIGH",
+  "run": "run37",
+  "method": "full"
+ }
+]

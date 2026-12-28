@@ -1,0 +1,42 @@
+[
+  {
+    "system": "OTel",
+    "records": 571,
+    "queries": 426,
+    "ratio": 23.15,
+    "scan_first_s": 33.861816,
+    "index_first_s": 1.462845,
+    "scan_warm_ms": 131.274,
+    "index_warm_ms": 207.722
+  },
+  {
+    "system": "OTel",
+    "records": 634,
+    "queries": 426,
+    "ratio": 32.36,
+    "scan_first_s": 39.671363,
+    "index_first_s": 1.226113,
+    "scan_warm_ms": 119.055,
+    "index_warm_ms": 219.603
+  },
+  {
+    "system": "OTel",
+    "records": 712,
+    "queries": 426,
+    "ratio": 33.38,
+    "scan_first_s": 46.156954,
+    "index_first_s": 1.382695,
+    "scan_warm_ms": 155.07,
+    "index_warm_ms": 228.023
+  },
+  {
+    "system": "TT",
+    "records": 47,
+    "queries": 59,
+    "ratio": 6.5,
+    "scan_first_s": 1.328281,
+    "index_first_s": 0.204194,
+    "scan_warm_ms": 9.849,
+    "index_warm_ms": 71.518
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "pair": 1,
+    "coverage": 4,
+    "full_tokens": 61563,
+    "ablation_tokens": 334088,
+    "full_s": 564.44,
+    "ablation_s": 661.222,
+    "compact_tokens": 74197,
+    "compact_s": 1105.2
+  },
+  {
+    "pair": 1,
+    "coverage": 8,
+    "full_tokens": 61028,
+    "ablation_tokens": 371749,
+    "full_s": 546.178,
+    "ablation_s": 536.735,
+    "compact_tokens": 135827,
+    "compact_s": 930.4
+  },
+  {
+    "pair": 1,
+    "coverage": 12,
+    "full_tokens": 61100,
+    "ablation_tokens": 330159,
+    "full_s": 546.496,
+    "ablation_s": 535.239,
+    "compact_tokens": 200394,
+    "compact_s": 790.4
+  },
+  {
+    "pair": 2,
+    "coverage": 4,
+    "full_tokens": 62028,
+    "ablation_tokens": 331805,
+    "full_s": 616.709,
+    "ablation_s": 611.141,
+    "compact_tokens": 141678,
+    "compact_s": 691.6
+  },
+  {
+    "pair": 2,
+    "coverage": 8,
+    "full_tokens": 60579,
+    "ablation_tokens": 499030,
+    "full_s": 596.478,
+    "ablation_s": 572.51,
+    "compact_tokens": 215102,
+    "compact_s": 1129.2
+  },
+  {
+    "pair": 2,
+    "coverage": 12,
+    "full_tokens": 61062,
+    "ablation_tokens": 368470,
+    "full_s": 550.807,
+    "ablation_s": 536.947,
+    "compact_tokens": 185043,
+    "compact_s": 562.2
+  }
+]

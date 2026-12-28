@@ -1,0 +1,70 @@
+[
+ {
+  "level": "Low",
+  "stage": "first_pass",
+  "records": "571",
+  "queries": "426",
+  "full_seconds": "33.861816031999986",
+  "indexed_seconds": "1.4628445799999852",
+  "proof_equal": "True"
+ },
+ {
+  "level": "Low",
+  "stage": "same_snapshot_repeat",
+  "records": "571",
+  "queries": "426",
+  "full_seconds": "0.13127399500003634",
+  "indexed_seconds": "0.20772166500004374",
+  "proof_equal": "True"
+ },
+ {
+  "level": "Medium",
+  "stage": "first_pass",
+  "records": "634",
+  "queries": "426",
+  "full_seconds": "39.671363078999754",
+  "indexed_seconds": "1.2261126670000522",
+  "proof_equal": "True"
+ },
+ {
+  "level": "Medium",
+  "stage": "same_snapshot_repeat",
+  "records": "634",
+  "queries": "426",
+  "full_seconds": "0.11905482899993558",
+  "indexed_seconds": "0.21960337099990568",
+  "proof_equal": "True"
+ },
+ {
+  "level": "High",
+  "stage": "first_pass",
+  "records": "712",
+  "queries": "426",
+  "full_seconds": "46.15695442099974",
+  "indexed_seconds": "1.3826945000001132",
+  "proof_equal": "True"
+ },
+ {
+  "level": "High",
+  "stage": "same_snapshot_repeat",
+  "records": "712",
+  "queries": "426",
+  "full_seconds": "0.1550699949999057",
+  "indexed_seconds": "0.22802300200014258",
+  "proof_equal": "True"
+ },
+ {
+  "prefix_records": 47,
+  "stage": "first_pass",
+  "queries": 59,
+  "full_seconds": 1.3282805094495416,
+  "indexed_seconds": 0.20419428404420614
+ },
+ {
+  "prefix_records": 47,
+  "stage": "same_snapshot_repeat",
+  "queries": 59,
+  "full_seconds": 0.009848966263234615,
+  "indexed_seconds": 0.07151761930435896
+ }
+]

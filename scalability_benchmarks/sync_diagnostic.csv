@@ -1,0 +1,9 @@
+N,method,sync_seconds
+1000,full_cold,0
+1000,indexed_first,0.06748725000000011
+1000,full_warm,0
+1000,indexed_warm,0
+10000,full_cold,0
+10000,indexed_first,0.9541044169999964
+10000,full_warm,0
+10000,indexed_warm,0

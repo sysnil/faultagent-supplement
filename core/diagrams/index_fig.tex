@@ -1,0 +1,135 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage{inconsolata}
+\usetikzlibrary{arrows.meta,calc}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\pdftrailerid{}
+\definecolor{ink}{HTML}{1E293B}
+\definecolor{muted}{HTML}{475569}
+\definecolor{wire}{HTML}{94A3B8}
+\definecolor{gridc}{HTML}{E2E8F0}
+\definecolor{sea}{HTML}{0B6E5C}
+\definecolor{ocean}{HTML}{125988}
+\definecolor{clay}{HTML}{B4481D}
+\newcommand{\sm}{\sffamily\fontsize{7.2}{8.2}\selectfont}
+\newcommand{\mi}{\sffamily\fontsize{6.4}{7.3}\selectfont}
+\newcommand{\xs}{\sffamily\fontsize{5.9}{6.8}\selectfont}
+\newcommand{\hd}{\sffamily\bfseries\fontsize{8.1}{9.0}\selectfont}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=-1pt,text=ink,font=\sm,line cap=round,line join=round]
+
+% --- Shared Legend (top centered across 388pt) ---
+\fill[ocean] (56,5.5) circle (2.2pt);
+\node[anchor=west] at (61,5.5) {Full-Scan (first pass)};
+\fill[clay] (150,3.4) rectangle (154.2,7.6);
+\node[anchor=west] at (157.5,5.5) {Indexed (first pass)};
+\draw[sea,line width=1.0pt,dash pattern=on 2.5pt off 1.5pt] (242,5.5) -- (254,5.5);
+\fill[sea] (248,3.3) -- (250.4,7.5) -- (245.6,7.5) -- cycle;
+\node[anchor=west] at (257.5,5.5) {Indexed (+100 append)};
+
+% ============================================================
+% PANEL (a): Live deployment snapshots
+% ============================================================
+\node[anchor=west,font=\hd] at (0,21) {(a) Live deployments};
+\node[anchor=west,font=\mi,text=muted] at (85,21.3) {(426 OTel / 59 TT queries)};
+
+% x-axis mapping: t in [0.05, 180], x in [42, 180], span = 3.5563 decades => 38.804 pt/dec
+\foreach \tx/\tl in {53.7/0.1, 92.5/1, 131.3/10, 170.1/100} {
+  \draw[gridc,line width=0.5pt] (\tx,32) -- (\tx,110);
+  \draw[wire,line width=0.6pt] (\tx,110) -- (\tx,112.8);
+  \node[anchor=north,font=\mi,text=muted] at (\tx,114) {\tl};
+}
+\draw[wire,line width=0.65pt] (42,32) -- (42,110) -- (181,110);
+
+\foreach \yy/\lbl/\ix/\sx/\il/\sl/\rat in {
+  43/{OTel 571}/98.9/151.9/1.46/33.9/{23.1$\times$},
+  61/{OTel 634}/96.0/154.5/1.23/39.7/{32.4$\times$},
+  79/{OTel 712}/98.0/157.1/1.38/46.2/{33.4$\times$},
+  97/{TT 47}/65.7/97.3/0.20/1.33/{6.5$\times$}
+} {
+  \draw[gridc!70,line width=0.4pt] (42,\yy) -- (181,\yy);
+  \node[anchor=east,font=\sm] at (38.5,\yy) {\lbl};
+  \draw[wire,line width=1.25pt] (\ix,\yy) -- (\sx,\yy);
+  \fill[clay] (\ix-2.1,\yy-2.1) rectangle (\ix+2.1,\yy+2.1);
+  \fill[ocean] (\sx,\yy) circle (2.3pt);
+  \node[anchor=east,font=\mi,text=clay] at (\ix-3.8,\yy) {\il};
+  \node[anchor=west,font=\mi,text=ocean] at (\sx+3.8,\yy) {\sl};
+  \pgfmathsetmacro{\mx}{0.5*(\ix+\sx)}
+  \node[fill=white,inner xsep=1.6pt,inner ysep=0.5pt,font=\mi\bfseries,text=ink] at (\mx,\yy) {\rat};
+}
+
+% Clean non-overlapping warm-cache note tucked right of TT 47 (1.33 ends at ~114, box starts at ~124)
+\node[anchor=south east,align=right,font=\xs,text=muted,
+      fill=gridc!35,draw=wire!60,rounded corners=2pt,line width=0.45pt,
+      inner xsep=3pt,inner ysep=2pt] at (180.5,106.5)
+      {Warm: Scan faster\\[-0.5pt]by 0.17--1.05\,ms/q};
+
+\node[anchor=north,font=\mi,text=muted] at (111.5,123.5) {First-pass batch time (s, log scale)};
+
+% Subtle vertical separator
+\draw[gridc,line width=0.7pt] (191,18) -- (191,132);
+
+% ============================================================
+% PANEL (b): Selective synthetic scaling (500 -> 10,000)
+% ============================================================
+\node[anchor=west,font=\hd] at (200,21) {(b) Synthetic scaling};
+\node[anchor=west,font=\mi,text=muted] at (285,21.3) {(64 selective queries)};
+
+\foreach \ty/\tl in {102.2/0.1, 82.7/1, 63.2/10, 43.7/100} {
+  \draw[gridc,line width=0.5pt] (226,\ty) -- (368,\ty);
+  \draw[wire,line width=0.6pt] (223.2,\ty) -- (226,\ty);
+  \node[anchor=east,font=\mi,text=muted] at (221.5,\ty) {\tl};
+}
+\draw[wire,line width=0.65pt] (226,32) -- (226,110) -- (368,110);
+
+\foreach \tx/\tl in {236/500, 266/1k, 296/2k, 326/5k, 356/10k} {
+  \draw[wire,line width=0.6pt] (\tx,110) -- (\tx,112.8);
+  \node[anchor=north,font=\mi,text=muted] at (\tx,114) {\tl};
+}
+
+\fill[ocean,opacity=0.07]
+  (236,64.6) -- (266,58.2) -- (296,51.5) -- (326,42.9) -- (356,36.8) --
+  (356,74.9) -- (326,83.0) -- (296,90.7) -- (266,95.6) -- (236,99.8) -- cycle;
+
+\foreach \tx/\yt/\yb/\rat in {
+  236/64.6/99.8/{64.8$\times$},
+  296/51.5/90.7/{102.4$\times$},
+  326/42.9/83.0/{113.9$\times$},
+  356/36.8/74.9/{90.5$\times$}
+} {
+  \draw[muted!80,{Stealth[length=2.8pt,width=2.2pt]}-{Stealth[length=2.8pt,width=2.2pt]},line width=0.55pt]
+    (\tx,\yt+3.6) -- (\tx,\yb-3.6);
+  \pgfmathsetmacro{\my}{0.5*(\yt+\yb)}
+  \node[fill=white,inner xsep=1.2pt,inner ysep=0.5pt,font=\mi\bfseries,text=ink] at (\tx,\my) {\rat};
+}
+
+\draw[sea,line width=1.0pt,dash pattern=on 2.5pt off 1.5pt]
+  (236,105.5) -- (266,102.6) -- (296,98.5) -- (326,88.5) -- (356,83.3);
+\foreach \tx/\ty in {236/105.5, 266/102.6, 296/98.5, 326/88.5, 356/83.3} {
+  \fill[sea] (\tx,\ty-2.2) -- (\tx+2.2,\ty+1.8) -- (\tx-2.2,\ty+1.8) -- cycle;
+}
+
+\draw[clay,line width=1.35pt]
+  (236,99.8) -- (266,95.6) -- (296,90.7) -- (326,83.0) -- (356,74.9);
+\foreach \tx/\ty in {236/99.8, 266/95.6, 296/90.7, 326/83.0, 356/74.9} {
+  \fill[clay] (\tx-2.0,\ty-2.0) rectangle (\tx+2.0,\ty+2.0);
+}
+
+\draw[ocean,line width=1.35pt]
+  (236,64.6) -- (266,58.2) -- (296,51.5) -- (326,42.9) -- (356,36.8);
+\foreach \tx/\ty in {236/64.6, 266/58.2, 296/51.5, 326/42.9, 356/36.8} {
+  \fill[ocean] (\tx,\ty) circle (2.2pt);
+}
+
+\node[anchor=west,font=\mi\bfseries,text=ocean] at (360,36.8) {226.4\,s};
+\node[anchor=west,font=\mi\bfseries,text=clay]  at (360,74.2) {2.50\,s};
+\node[anchor=west,font=\mi,text=sea]            at (360,84.0) {0.93\,s};
+
+\node[anchor=north,font=\mi,text=muted] at (297,123.5) {Synthetic history size (records)};
+\node[rotate=90,anchor=south,font=\mi,text=muted] at (208,71) {Batch time (s, log)};
+
+\end{tikzpicture}
+\end{document}

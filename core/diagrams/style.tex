@@ -1,0 +1,30 @@
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage{inconsolata,fontawesome5}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric,calc,patterns,decorations.pathreplacing}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\pdftrailerid{}
+\definecolor{ink}{HTML}{1E293B}
+\definecolor{muted}{HTML}{475569}
+\definecolor{wire}{HTML}{94A3B8}
+\definecolor{slate}{HTML}{64748B}
+\definecolor{sea}{HTML}{0B6E5C}
+\definecolor{ocean}{HTML}{125988}
+\definecolor{clay}{HTML}{B4481D}
+\definecolor{amber}{HTML}{9A6700}
+\definecolor{plum}{HTML}{5B3E96}
+\newcommand{\T}{\mathsf{T}}\newcommand{\F}{\mathsf{F}}\newcommand{\U}{\mathsf{U}}
+\newcommand{\sm}{\sffamily\fontsize{7.3}{8.3}\selectfont}
+\newcommand{\mi}{\sffamily\fontsize{6.6}{7.3}\selectfont}
+\newcommand{\hd}{\sffamily\bfseries\fontsize{8.7}{9.5}\selectfont}
+\tikzset{chart/.style={x=1pt,y=-1pt,draw=ink,text=ink,font=\sm,line cap=round,line join=round},
+every node/.style={inner sep=0pt,outer sep=0pt,align=center},
+panel/.style={draw=#1,fill=#1!4,rounded corners=3.5pt,line width=.55pt},
+tile/.style={draw=#1,fill=white,rounded corners=2.2pt,line width=.55pt,inner xsep=3pt,inner ysep=2pt},
+tag/.style={draw=#1!75,fill=#1!9,text=#1,rounded corners=1.5pt,line width=.45pt,inner xsep=3pt,inner ysep=1.6pt,font=\sm\bfseries},
+flow/.style={draw=#1,-{Stealth[length=4pt,width=2.8pt]},line width=.65pt,rounded corners=2pt},
+hint/.style={font=\mi,text=muted},dsh/.style={dash pattern=on 3pt off 2pt}}
+\newcommand{\ok}{\textcolor{sea}{\faCheck}}
+\newcommand{\nope}{\textcolor{clay}{\faTimes}}

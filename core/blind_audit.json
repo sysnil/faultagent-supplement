@@ -1,0 +1,736 @@
+{
+  "source_file": "joint.jsonl",
+  "source_sha256": "73b1892db2f543f621120b43b0fc07cb1a1cd411c13832c010560c182ddc172d",
+  "population_size": 899,
+  "sample_size": 100,
+  "sampling_method": "proportional stratified random sampling (Hamilton largest-remainder), shuffled",
+  "seed": 20270111,
+  "strata_population": {
+    "historical=False|expected=FALSE": 16,
+    "historical=False|expected=TRUE": 32,
+    "historical=False|expected=UNKNOWN": 72,
+    "historical=True|expected=FALSE": 143,
+    "historical=True|expected=TRUE": 441,
+    "historical=True|expected=UNKNOWN": 195
+  },
+  "strata_quotas": {
+    "historical=False|expected=FALSE": 2,
+    "historical=False|expected=TRUE": 3,
+    "historical=False|expected=UNKNOWN": 8,
+    "historical=True|expected=FALSE": 16,
+    "historical=True|expected=TRUE": 49,
+    "historical=True|expected=UNKNOWN": 22
+  },
+  "summary": {
+    "agree": 100,
+    "total": 100,
+    "agreement": 1.0,
+    "wilson_95_ci": [
+      0.963,
+      1.0
+    ],
+    "cohen_kappa_unweighted": 1.0
+  },
+  "annotations": [
+    {
+      "blind_id": "A001",
+      "case_id": 228,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A002",
+      "case_id": 39,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A003",
+      "case_id": 424,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A004",
+      "case_id": 221,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A005",
+      "case_id": 374,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A006",
+      "case_id": 614,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A007",
+      "case_id": 527,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A008",
+      "case_id": 642,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A009",
+      "case_id": 332,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A010",
+      "case_id": 722,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A011",
+      "case_id": 541,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A012",
+      "case_id": 205,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A013",
+      "case_id": 679,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A014",
+      "case_id": 75,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A015",
+      "case_id": 131,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A016",
+      "case_id": 325,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A017",
+      "case_id": 192,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A018",
+      "case_id": 791,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A019",
+      "case_id": 534,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A020",
+      "case_id": 850,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A021",
+      "case_id": 316,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A022",
+      "case_id": 272,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A023",
+      "case_id": 6,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A024",
+      "case_id": 705,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A025",
+      "case_id": 625,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A026",
+      "case_id": 421,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A027",
+      "case_id": 329,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A028",
+      "case_id": 203,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A029",
+      "case_id": 620,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A030",
+      "case_id": 135,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A031",
+      "case_id": 720,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A032",
+      "case_id": 656,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A033",
+      "case_id": 569,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A034",
+      "case_id": 801,
+      "historical": false,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A035",
+      "case_id": 117,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A036",
+      "case_id": 448,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A037",
+      "case_id": 181,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A038",
+      "case_id": 624,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A039",
+      "case_id": 661,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A040",
+      "case_id": 684,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A041",
+      "case_id": 594,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A042",
+      "case_id": 250,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A043",
+      "case_id": 406,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A044",
+      "case_id": 399,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A045",
+      "case_id": 493,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A046",
+      "case_id": 780,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A047",
+      "case_id": 495,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A048",
+      "case_id": 471,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A049",
+      "case_id": 694,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A050",
+      "case_id": 473,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A051",
+      "case_id": 10,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A052",
+      "case_id": 857,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A053",
+      "case_id": 20,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A054",
+      "case_id": 824,
+      "historical": false,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A055",
+      "case_id": 385,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A056",
+      "case_id": 753,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A057",
+      "case_id": 67,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A058",
+      "case_id": 517,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A059",
+      "case_id": 248,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A060",
+      "case_id": 100,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A061",
+      "case_id": 511,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A062",
+      "case_id": 813,
+      "historical": false,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A063",
+      "case_id": 165,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A064",
+      "case_id": 524,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A065",
+      "case_id": 147,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A066",
+      "case_id": 872,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A067",
+      "case_id": 78,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A068",
+      "case_id": 81,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A069",
+      "case_id": 40,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A070",
+      "case_id": 773,
+      "historical": false,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A071",
+      "case_id": 189,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A072",
+      "case_id": 213,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A073",
+      "case_id": 630,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A074",
+      "case_id": 198,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A075",
+      "case_id": 323,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A076",
+      "case_id": 253,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A077",
+      "case_id": 142,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A078",
+      "case_id": 864,
+      "historical": false,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A079",
+      "case_id": 797,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A080",
+      "case_id": 245,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A081",
+      "case_id": 690,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A082",
+      "case_id": 757,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A083",
+      "case_id": 126,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A084",
+      "case_id": 533,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A085",
+      "case_id": 682,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A086",
+      "case_id": 654,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A087",
+      "case_id": 802,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A088",
+      "case_id": 446,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A089",
+      "case_id": 891,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A090",
+      "case_id": 790,
+      "historical": false,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A091",
+      "case_id": 574,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A092",
+      "case_id": 489,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A093",
+      "case_id": 646,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A094",
+      "case_id": 503,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A095",
+      "case_id": 60,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A096",
+      "case_id": 9,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A097",
+      "case_id": 207,
+      "historical": true,
+      "expected": "FALSE",
+      "annotator": "FALSE"
+    },
+    {
+      "blind_id": "A098",
+      "case_id": 410,
+      "historical": true,
+      "expected": "UNKNOWN",
+      "annotator": "UNKNOWN"
+    },
+    {
+      "blind_id": "A099",
+      "case_id": 101,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    },
+    {
+      "blind_id": "A100",
+      "case_id": 754,
+      "historical": true,
+      "expected": "TRUE",
+      "annotator": "TRUE"
+    }
+  ]
+}

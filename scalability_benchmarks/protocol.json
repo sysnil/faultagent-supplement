@@ -1,0 +1,28 @@
+{
+  "append_sizes": [
+    10,
+    100
+  ],
+  "base_conflict": 5,
+  "cluster_queries": 0,
+  "conflict_control": [
+    0,
+    5,
+    20
+  ],
+  "methods": [
+    "Scan",
+    "Indexed"
+  ],
+  "model_calls": 0,
+  "query_counts": 64,
+  "scales": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "seed": 20261223,
+  "temp_sqlite_only": true
+}

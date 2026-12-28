@@ -1,0 +1,61 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (396,158);
+
+\node[font=\hd,anchor=west] at (2,7) {(a) \ \ Same action and target};
+\node[anchor=west,text=muted] at (117,7) {PodFailure on Order Service};
+\node[hint,anchor=east] at (394,7) {Coverage before test 4};
+\path[fill=clay!6,draw=clay!60,dsh,rounded corners=2pt] (180,16) rectangle (246,80);
+\node[text=clay,font=\mi\bfseries] at (213,22) {\faBolt\ \ Fault window};
+\draw[flow=wire] (45,22)--(174,22);
+\node[hint,fill=white,inner xsep=2pt] at (111,22) {setup};
+\draw[flow=wire] (252,22)--(317,22);
+\node[hint,fill=white,inner xsep=2pt] at (284,22) {recovery};
+\foreach \y/\nm in {37/{Test 3},64/{Test 4}}{
+\node[anchor=west,font=\sm\bfseries] at (4,\y) {\nm};
+\node[tile=wire,minimum width=36pt] at (60,\y) {Reserve};
+\draw[flow=muted] (78,\y)--(91,\y);
+\draw[flow=muted] (165,\y)--(193,\y);
+\draw[flow=muted] (233,\y)--(260,\y);
+\draw[flow=muted] (306,\y)--(326,\y);}
+\node[tile=wire,minimum width=73pt] at (128,37) {Unpaid};
+\node[tile=wire,minimum width=73pt] at (128,64) {Pay $\to$ Paid};
+\node[tile=clay,minimum width=39pt,font=\sm\bfseries] at (213,37) {Pay};
+\node[tile=clay,minimum width=39pt,font=\sm\bfseries] at (213,64) {Cancel};
+\node[hint] at (213,46.5) {effect \ok\ \ recovery \ok};
+\draw[flow=ocean,line width=.45pt] (60,58) -- (60,50) -- (172,50) -- (172,58) -- (194,58);
+\node[hint,text=ocean,fill=white,inner xsep=2pt] at (117,50) {same \texttt{order\_id}};
+\node[tile=wire,minimum width=45pt] at (283,37) {Order read};
+\node[tile=wire,minimum width=45pt] at (283,64) {API + SQL};
+\node[tag=sea,minimum width=65pt] at (360,37) {$\T$ \ Witnessed};
+\node[tag=clay,minimum width=65pt] at (360,64) {$\F$ \ Residual};
+\node[hint,text=clay] at (320,77) {Later observed: flag 1, order still paid};
+\node[hint,anchor=west] at (4,77) {Inject $\to$ observe effect $\to$ revoke $\to$ recover};
+\draw[wire!65] (2,85)--(394,85);
+\node[font=\hd,anchor=west] at (2,93) {(b) \ \ Two ways to lose the association};
+\node[hint,anchor=east] at (394,93) {(illustrative)};
+\draw[panel=slate] (2,101) rectangle (192,156);
+\draw[panel=slate] (199,101) rectangle (394,156);
+\node[font=\sm\bfseries,anchor=west] at (9,109) {Marginal projection};
+\node[hint] at (122,109) {Order Svc};
+\node[hint] at (166,109) {Other Svc};
+\draw[wire!75] (9,115)--(185,115) (9,127)--(185,127) (9,139)--(185,139) (100,115)--(100,139) (144,115)--(144,139);
+\node[anchor=west] at (10,121) {Unpaid / Pay};
+\node[anchor=west] at (10,133) {Paid / Cancel};
+\foreach \x/\y in {122/121,166/121,166/133}{\node at (\x,\y) {\ok};}
+\node[text=clay,font=\sm\bfseries] at (122,133) {$\F$ gap};
+\node[font=\mi] at (97,147) {$\mathrm{Covered}(T)\land\mathrm{Covered}(D)\land\mathrm{Covered}(W)\not\Rightarrow\mathrm{Covered}(T,D,W)$};
+\node[font=\sm\bfseries,anchor=west] at (205,109) {Split facts};
+\node[hint] at (263,109) {Effect};
+\node[hint] at (290,109) {Recovery};
+\node[hint] at (355,109) {Verdict};
+\draw[wire!75] (205,115)--(388,115) (205,139)--(388,139);
+\foreach \y/\r/\eff/\rec in {121/a/\ok/\nope,133/b/\nope/\ok,147/c/\ok/?}{
+\node at (223,\y) {$r_{\r}$};\node at (263,\y) {\eff};\node at (290,\y) {\rec};}
+\draw[decorate,decoration={brace,amplitude=3pt},muted] (305,117)--(305,137);
+\node[font=\mi,text=clay] at (351,127) {$g(r_a)\ne g(r_b)$\\$\F$ \ cannot merge};
+\node[tag=amber,font=\mi\bfseries] at (351,147) {$\U$ \ inspect first};
+\end{tikzpicture}
+\end{document}

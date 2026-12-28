@@ -1,0 +1,7 @@
+[
+  {"records":500,   "scan_first_s":8.520,   "index_first_s":0.132, "ratio":64.78,  "scan_warm_ms_per_query":0.189, "index_warm_ms_per_query":0.528},
+  {"records":1000,  "scan_first_s":18.131,  "index_first_s":0.218, "ratio":83.31,  "scan_warm_ms_per_query":0.242, "index_warm_ms_per_query":0.742},
+  {"records":2000,  "scan_first_s":39.853,  "index_first_s":0.389, "ratio":102.43, "scan_warm_ms_per_query":0.372, "index_warm_ms_per_query":1.196},
+  {"records":5000,  "scan_first_s":110.268, "index_first_s":0.969, "ratio":113.85, "scan_warm_ms_per_query":0.743, "index_warm_ms_per_query":2.701},
+  {"records":10000, "scan_first_s":226.447, "index_first_s":2.502, "ratio":90.52,  "scan_warm_ms_per_query":1.365, "index_warm_ms_per_query":6.054}
+]

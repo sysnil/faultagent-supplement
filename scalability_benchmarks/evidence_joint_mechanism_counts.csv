@@ -1,0 +1,16 @@
+metric,count,scope,interpretation
+rows,899,core/joint.jsonl,complete 899-row offline supplement
+different_native_cannot_stitch,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+different_generation_cannot_stitch,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+missing_generation_stays_unknown,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+different_observation_window,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+unproved_cross_V_join,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+explicit_contract_projection,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+contradictory_same_anchor,0,predeclared truth case IDs,"case-count, not runtime solver call count"
+cohort_anti_stitch_case_count,0,predeclared truth case IDs,explicit anti-stitch families
+explicit_contract_projection_case_count,0,predeclared truth case IDs,explicit projection family
+symbolic_region_query_rows,0,core/joint.jsonl,"serialized query lexical audit, not solver invocation count"
+partition_8192_case_rows,0,core/joint.jsonl,no 8192 token/field or saturation field serialized
+labels_TRUE,473,core/joint.jsonl,frozen expected labels
+labels_FALSE,159,core/joint.jsonl,frozen expected labels
+labels_UNKNOWN,267,core/joint.jsonl,frozen expected labels

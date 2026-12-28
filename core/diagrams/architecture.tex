@@ -1,0 +1,69 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (396,188);
+
+\foreach \x/\c/\s in {4/ocean/Deterministic,87/plum/LLM policy,158/sea/Execution and SUT}{
+\draw[panel=\c] (\x,3) rectangle ++(8,6);
+\node[font=\mi,anchor=west] at (\x+11,6) {\s};}
+\draw[panel=slate,dsh] (264,3) rectangle ++(9,6);
+\node[hint,anchor=west] at (277,6) {Separately evaluated extensions};
+\draw[panel=ocean] (2,15) rectangle (193,95);
+\node[font=\hd,text=ocean,anchor=west] at (9,24) {Evidence solver \enspace\textnormal{(Alg. 1)}};
+\node[tag=ocean,font=\mi] at (158,24) {Cache \ \ Cor. 1};
+\node[cylinder,shape border rotate=90,aspect=.29,draw=ocean,fill=white,minimum height=49pt,minimum width=50pt,font=\mi] at (34,61) {\textbf{History $H$}\\snapshot\\$F_r,V_r,I_r,O_r$\\revision log};
+\draw[flow=ocean] (60,60)--(69,60);
+\foreach \y/\titletext/\desc in {42/Index/{lists + null bucket, $D_q$},61/Qualify/{$g(r),E_{gp}^{\pm}, V_a\!\to V_b$},80/Partition/{cells, $\mathcal D_q\setminus L$}}{
+\draw[tile=ocean] (70,\y-7) rectangle (186,\y+7);
+\node[font=\sm\bfseries,anchor=west,text=ocean] at (75,\y) {\titletext};
+\node[font=\mi,anchor=east] at (180,\y) {\desc};}
+\draw[flow=ocean] (127,49)--(127,54);
+\draw[flow=ocean] (127,68)--(127,73);
+\node[tile=slate,minimum width=128pt] at (329,22) {\faFileCode\ \ Action schemas + topology};
+\draw[flow=slate] (329,29)--(329,35);
+\node[tile=ocean,minimum width=128pt,minimum height=15pt,font=\sm] at (329,43) {\textbf{Filter} \ \ action key + availability};
+\draw[flow=muted] (329,51)--(329,57);
+\draw[panel=plum] (265,58) rectangle (393,84);
+\node[font=\hd,text=plum] at (329,66) {\faMicrochip\ \ LLM policy \ \ \texttt{gpt-6.1-sol}};
+\node[font=\mi] at (329,77) {Four intents + attempt memory $M$};
+\draw[flow=ocean] (193,67)--(265,67);
+\node[font=\sm] at (229,38) {$K_H,\ R_H,\ U_H$};
+\foreach \x/\c/\s in {213/sea/T,229/clay/F,245/amber/U}{\node[circle,draw=\c,fill=\c!8,text=\c,font=\mi\bfseries,minimum size=11pt]at(\x,52){\s};}
+\node[hint] at (228,78) {Proof references\\$\leq 1$ sample/item};
+\node[tile=slate,dsh,font=\mi,minimum width=56pt] at (294,93) {16-item registry};
+\node[tile=slate,dsh,font=\mi,minimum width=60pt] at (361,93) {Stateful 3--12 steps};
+\draw[flow=plum] (326,84)--(326,107)--(365,107)--(365,125);
+\node[hint,fill=white] at (358,102) {intent, ID, $P,D,W$};
+\draw[flow=clay,dsh] (274,125)--(274,116)--(248,116)--(248,103)--(149,103)--(149,95);
+\node[font=\mi,text=clay,fill=white,inner sep=1pt] at (196,103) {concrete joint check};
+\draw[flow=clay,dsh] (294,125)--(294,111)--(258,111)--(258,79)--(265,79);
+\node[hint,text=clay,anchor=east,fill=white,inner sep=1pt]at(313,110){$\ne\F$ on Joint: replan};
+\draw[panel=sea] (195,120) rectangle (394,156);
+\node[tile=sea,minimum width=47pt] at (365,131) {Bind $F,V$};
+\node[tile=sea,minimum width=57pt] at (294,131) {\faIcon{shield-alt}\ \ Joint gate};
+\node[tile=sea,minimum width=50pt] at (225,131) {Admission};
+\draw[flow=sea] (341,131)--(323,131);
+\draw[flow=sea] (265,131)--node[above=1pt,font=\mi]{$\F$}(250,131);
+\node[hint,anchor=west] at (200,146) {epoch and budget};
+\node[font=\sm\bfseries,text=sea,anchor=east] at (387,146) {Delegate (Alg. 2)};
+\draw[panel=sea,dsh] (79,112) rectangle (172,156);
+\node[font=\sm\bfseries,text=sea] at (125,120) {Kubernetes SUT};
+\foreach \x in {101,125,149}{\node[tile=sea,font=\mi] at (\x,132){\faServer};}
+\draw[flow=sea](108,132)--(118,132);\draw[flow=sea](132,132)--(142,132);
+\node[font=\mi] at (125,146) {\faBolt\ Chaos Mesh + observers};
+\draw[flow=sea](200,131)--(172,131);
+\node[hint] at (183,142) {inject\\revoke};
+\node[tile=ocean,minimum width=56pt,minimum height=32pt,font=\mi] at (31,134) {\textbf{Record}\\all outcomes\\and conflicts};
+\draw[flow=sea](79,134)--(60,134);
+\draw[flow=ocean,line width=.9pt](32,118)--(32,95);
+\node[hint,text=ocean,anchor=west] at (37,107) {append to $H$};
+\draw[wire,dsh](2,163)--(394,163);
+\node[hint,fill=white,inner sep=2pt] at (212,163) {Isolation boundary \enspace Private labels and scores never enter the policy};
+\draw[flow=slate,dsh](31,150)--(31,171);
+\node[hint,anchor=west,fill=white] at (36,162) {read only};
+\draw[panel=slate](2,171) rectangle (394,187);
+\node[font=\sm\bfseries] at (49,179) {\faCheckDouble\ Independent scoring};
+\foreach \x/\s in {126/{$K_c,K_j$ + union},195/Retirement,261/Repeats,342/Cost + business oracle}{\node[tag=slate,font=\mi]at(\x,179){\s};}
+\end{tikzpicture}
+\end{document}
